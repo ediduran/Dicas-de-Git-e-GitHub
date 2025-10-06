@@ -1,0 +1,1 @@
+# Minha pasta git 2025
